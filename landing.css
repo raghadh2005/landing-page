@@ -1,3 +1,4 @@
+
 /* General Settings */
 * {
     margin: 0;
@@ -168,11 +169,31 @@ body {
     flex: 1;
     min-width: 250px;
     max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .testimonial-card p {
     margin-bottom: 20px;
     color: #555;
+}
+
+/* Testimonial Profile */
+.testimonial-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: right;
+    margin-top: 15px;
+}
+
+.testimonial-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .testimonial-card h3 {
